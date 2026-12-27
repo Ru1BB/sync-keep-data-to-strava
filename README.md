@@ -76,3 +76,5 @@ node --check static/app.js
 ## 来源与许可证
 
 参考项目和协议实现来源见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。保留原仓库的 [MIT 许可证](LICENSE)及原作者版权声明。
+
+[MITNC-1.1](LICENSE-MITNC) 仅适用于 Ru1BB 在此 Fork 中有权授权的原创增量。上游代码和第三方材料继续适用原有条款，此前按 MIT 许可证发布的版本保留原授权。
